@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f4f4f9;
+}
+
+#game-container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+}
+
+#message {
+    font-size: 1.2em;
+    margin: 10px 0;
+    font-weight: bold;
+    color: #007bff;
+}
+
+#status {
+    font-size: 1em;
+    margin-bottom: 20px;
+    color: #666;
+}
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px); /* 3 columns, each 100px wide */
+    grid-template-rows: repeat(3, 100px);    /* 3 rows, each 100px high */
+    gap: 5px;
+    margin: 0 auto;
+}
+
+.cell {
+    background-color: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3em;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.2s;
+    color: #333;
+}
+
+.cell:hover {
+    background-color: #ddd;
+}
+
+/* Styling for X and O to distinguish them */
+.cell.X {
+    color: #ff4136; /* Red */
+}
+
+.cell.O {
+    color: #0074d9; /* Blue */
+}
